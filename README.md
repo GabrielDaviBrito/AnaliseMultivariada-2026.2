@@ -26,7 +26,7 @@ Certifique-se de ter o **Python 3.10+** instalado em sua máquina.
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/GabrielDaviBrito/AnaliseMultivariada-2026.2.git](https://github.com/GabrielDaviBrito/AnaliseMultivariada-2026.2.git)
+   git clone https://github.com/GabrielDaviBrito/AnaliseMultivariada-2026.2.git
    cd AnaliseMultivariada-2026.2
    ```
 
